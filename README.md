@@ -1,0 +1,2 @@
+# nova-editor
+nova-editor
